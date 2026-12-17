@@ -59,6 +59,18 @@ li { margin: 6px 0; }
 
 a { color: var(--violet); }
 
+.button {
+  display: inline-block;
+  padding: 12px 22px;
+  border-radius: 999px;
+  background: linear-gradient(135deg, var(--violet), var(--magenta));
+  color: #fff;
+  font-weight: 600;
+  text-decoration: none;
+  box-shadow: 0 8px 20px rgba(106, 76, 245, .3);
+}
+.button:hover { filter: brightness(1.08); }
+
 footer {
   margin-top: 48px;
   padding-top: 16px;
