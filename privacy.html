@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Amuze — Privacy policy</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <p><a href="./">← Amuze</a></p>
+  <h1>Privacy policy</h1>
+  <p class="muted">Last updated: 17 December 2026</p>
+
+  <p>Amuze is a personal assistant app for iPhone. This policy explains what data Amuze uses, where it goes, and how you control it. In short: <strong>Amuze has no servers of its own.</strong> Your data stays on your devices and in your own iCloud, except for what is sent to the services you choose to use, as described below.</p>
+
+  <h2>Data stored on your device</h2>
+  <ul>
+    <li>Your conversations, scheduled tasks, settings and email briefings are stored on your iPhone.</li>
+    <li>Things Amuze remembers for you ("memory") are stored on your iPhone and, if iCloud is on, synced to your other devices through your own iCloud account (Apple's iCloud key-value storage).</li>
+    <li>API keys and Google sign-in tokens are stored in the iOS Keychain on your device.</li>
+  </ul>
+
+  <h2>Gmail data</h2>
+  <p>If you connect Gmail, Amuze asks Google for two permissions:</p>
+  <ul>
+    <li><strong>Read your email</strong> (<code>gmail.readonly</code>): to search and read messages when you ask, and to check for important new email at the interval you set.</li>
+    <li><strong>Manage drafts</strong> (<code>gmail.compose</code>): to save a reply as a draft in your Gmail, only after you approve it. Amuze never sends email; you send drafts yourself from Gmail.</li>
+  </ul>
+  <p>Amuze accesses Gmail through Google's Gmail MCP server, directly from your iPhone. When it checks for important email, it:</p>
+  <ul>
+    <li>reads recent unread messages matching your settings;</li>
+    <li>sends the content of each message it checks to the AI engine you selected (see below), to decide whether it is important, summarise it and draft a reply;</li>
+    <li>stores the summary and draft on your iPhone, and, if you allow it, saves up to three key facts to your memory and sets reminders for deadlines.</li>
+  </ul>
+  <p>Amuze's developer never receives your email: it goes from Google to your iPhone and, for the checks above, to the AI engine you chose. Amuze does not sell Gmail data, does not use it for advertising, and does not use it to develop, improve or train AI models.</p>
+  <p><strong>Amuze's use and transfer to any other app of information received from Google APIs will adhere to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</strong></p>
+
+  <h2>Services that receive data</h2>
+  <p>To answer you, Amuze sends your messages, and the content needed for the request (for example an email, your agenda or a web page), to the AI engine you choose in Settings:</p>
+  <ul>
+    <li><strong>Apple Intelligence</strong>: runs on your device; nothing leaves your iPhone.</li>
+    <li><strong>Claude</strong> by Anthropic, using your own API key: data is sent to Anthropic's API and handled under Anthropic's terms and privacy policy.</li>
+    <li><strong>Amazon Bedrock</strong>, using your own AWS key: data is sent to AWS in the region you choose and handled under AWS's terms.</li>
+  </ul>
+  <p>Other services, only if you turn them on: web search providers you configure (Brave Search, Tavily) receive your search queries; MCP servers you add receive the inputs of the tools Amuze calls on them; Apple's speech recognition processes what you say in voice mode.</p>
+
+  <h2>Calendar and Reminders</h2>
+  <p>If you allow access, Amuze reads your calendar and Apple Reminders on your device, and adds events and to-dos you approve. Agenda details are sent to your AI engine only when needed to answer you or prepare a brief.</p>
+
+  <h2>Your choices</h2>
+  <ul>
+    <li><strong>Disconnect Gmail</strong> with <em>Sign out</em> in Settings → Email. Amuze revokes its Google access and deletes its tokens. You can also remove access at <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.</li>
+    <li><strong>Delete memories</strong> one by one in Amuze, or turn memory off.</li>
+    <li><strong>Delete everything</strong> by deleting the app: its data on your iPhone is removed. Memories synced to iCloud can be removed in Amuze before deleting it.</li>
+  </ul>
+
+  <h2>Children</h2>
+  <p>Amuze is not directed at children under 13.</p>
+
+  <h2>Changes</h2>
+  <p>If this policy changes, the new version will be posted on this page with a new date.</p>
+
+  <h2>Contact</h2>
+  <p>Questions about privacy: open an issue at <a href="https://github.com/lhotea/amuze/issues">github.com/lhotea/amuze/issues</a>.</p>
+
+  <footer><a href="./">Amuze</a></footer>
+</main>
+</body>
+</html>
