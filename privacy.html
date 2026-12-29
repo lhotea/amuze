@@ -10,7 +10,7 @@
 <main>
   <p><a href="./">← Amuze</a></p>
   <h1>Privacy policy</h1>
-  <p class="muted">Last updated: 27 December 2026</p>
+  <p class="muted">Last updated: 29 December 2026</p>
 
   <p>Amuze is a personal assistant app for iPhone. This policy explains what data Amuze uses, where it goes, and how you control it. In short: <strong>Amuze has no servers of its own.</strong> Your data stays on your devices and in your own iCloud, except for what is sent to the services you choose to use, as described below.</p>
 
@@ -18,7 +18,7 @@
   <ul>
     <li>Your conversations, scheduled tasks, settings and email briefings are stored on your iPhone.</li>
     <li>Things Amuze remembers for you ("memory") are stored on your iPhone and, if iCloud is on, synced to your other devices through your own iCloud account (Apple's iCloud key-value storage).</li>
-    <li>API keys, the list of your email accounts, and Google and Microsoft sign-in tokens are stored in the iOS Keychain on your device.</li>
+    <li>API keys, the list of your email accounts, Google and Microsoft sign-in tokens, and the passwords of other email accounts you add are stored in the iOS Keychain on your device.</li>
   </ul>
 
   <h2>Gmail data</h2>
@@ -45,6 +45,15 @@
   </ul>
   <p>Amuze reads Outlook through Microsoft Graph, directly from your iPhone. When it checks an Outlook account for important email, it reads recent unread messages in your inbox and earlier messages of the same conversations, and handles them as described for Gmail above: the content goes to the AI engine you selected, and the results stay on your iPhone or, for key facts you allow it to save, in your memory. Amuze's developer never receives your email, and it is not sold, used for advertising, or used to develop, improve or train AI models.</p>
 
+  <h2>Other email accounts</h2>
+  <p>You can add an email account from another provider (for example SFR, Orange, Bluewin or GMX) with its address and password. Amuze then reads that mailbox over IMAP, directly from your iPhone, on an encrypted connection:</p>
+  <ul>
+    <li>The password is stored in the iOS Keychain on your iPhone and is sent only to the mail server you entered. Amuze's developer never receives it, and it is never sent to an AI engine.</li>
+    <li>Amuze only reads the inbox: to search and read messages when you ask, and to check for important new email if you turn that on for the account. It changes nothing in the mailbox, does not mark email as read, and cannot save drafts, send or delete.</li>
+    <li>Attachments are not read; only their names are.</li>
+  </ul>
+  <p>Email from these accounts is handled as described for Gmail above: the content of a message Amuze reads goes to the AI engine you selected, and the results stay on your iPhone or, for key facts you allow it to save, in your memory. It is not sold, used for advertising, or used to develop, improve or train AI models.</p>
+
   <h2>Services that receive data</h2>
   <p>To answer you, Amuze sends your messages, and the content needed for the request (for example an email, your agenda or a web page), to the AI engine you choose in Settings:</p>
   <ul>
@@ -68,7 +77,7 @@
 
   <h2>Your choices</h2>
   <ul>
-    <li><strong>Disconnect an email account</strong> with <em>Remove account</em> in Settings → Email. Amuze deletes its tokens and, for Gmail, revokes its Google access. You can also remove access at <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a> for Google, <a href="https://account.live.com/consent/Manage">account.live.com/consent/Manage</a> for personal Microsoft accounts, and <a href="https://myapps.microsoft.com">myapps.microsoft.com</a> for work or school accounts.</li>
+    <li><strong>Disconnect an email account</strong> with <em>Remove account</em> in Settings → Email. Amuze deletes its tokens and, for Gmail, revokes its Google access; for an account added with a password, it deletes the password from your iPhone. You can also remove access at <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a> for Google, <a href="https://account.live.com/consent/Manage">account.live.com/consent/Manage</a> for personal Microsoft accounts, and <a href="https://myapps.microsoft.com">myapps.microsoft.com</a> for work or school accounts.</li>
     <li><strong>Choose which accounts are checked</strong> for important email, or turn the checks off, in Settings → Email.</li>
     <li><strong>Delete memories</strong> one by one in Amuze, or turn memory off.</li>
     <li><strong>Delete everything</strong> by deleting the app: its data on your iPhone is removed. Memories synced to iCloud can be removed in Amuze before deleting it.</li>
